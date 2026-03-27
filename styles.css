@@ -192,7 +192,7 @@ button, input, select, textarea {
 }
 
 .nav__logo-img {
-    height: 60px; /* Ajusta el tamaño según sea necesario */
+    height: 90px; /* Tamaño del logo ampliado */
     object-fit: contain;
     transition: var(--transition);
 }
@@ -235,7 +235,7 @@ button, input, select, textarea {
     .nav__menu {
         position: fixed;
         background-color: var(--container-color);
-        top: -100%;
+        top: -150vh; /* Se usa vh para evitar bugs de Containing Block por backdrop-filter del header */
         left: 0;
         width: 100%;
         padding-block: 4rem;
@@ -973,9 +973,9 @@ button, input, select, textarea {
 }
 
 .footer__logo-img {
-    height: 100px;
+    height: 150px; /* Logo del pie de página ampliado */
     object-fit: contain;
-    filter: brightness(0) invert(1); /* Pinta el logo de blanco si tu logo es oscuro y el fondo es negro */
+    filter: brightness(0) invert(1);
 }
 
 .footer__description {
