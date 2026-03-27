@@ -189,17 +189,16 @@ button, input, select, textarea {
 .nav__logo {
     display: flex;
     align-items: center;
-    column-gap: .5rem;
-    color: var(--first-color);
-    font-weight: var(--font-bold);
-    font-family: var(--title-font);
-    font-size: 1.25rem;
-    letter-spacing: 1px;
 }
 
-.logo__icon {
-    font-size: 1.5rem;
-    color: var(--primary-accent);
+.nav__logo-img {
+    height: 60px; /* Ajusta el tamaño según sea necesario */
+    object-fit: contain;
+    transition: var(--transition);
+}
+
+.nav__logo:hover .nav__logo-img {
+    transform: scale(1.05);
 }
 
 .nav__actions {
@@ -972,13 +971,14 @@ button, input, select, textarea {
 }
 
 .footer__logo {
-    color: #fff;
-    font-size: 1.75rem;
-    font-weight: var(--font-extra-bold);
-    font-family: var(--title-font);
     display: inline-block;
     margin-bottom: 2rem;
-    letter-spacing: 1px;
+}
+
+.footer__logo-img {
+    height: 100px;
+    object-fit: contain;
+    filter: brightness(0) invert(1); /* Pinta el logo de blanco si tu logo es oscuro y el fondo es negro */
 }
 
 .footer__description {
@@ -1138,7 +1138,20 @@ button, input, select, textarea {
     background-color: var(--first-color);
 }
 
-/*=============== ADVANCED EFFECTS ===============*/
+/*=============== ADVANCED EFFECTS & WATERMARK ===============*/
+.watermark-overlay {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80vw;
+    max-width: 800px;
+    opacity: 0.05; /* Marca de agua sutil */
+    z-index: 0;
+    pointer-events: none;
+    user-select: none;
+}
+
 .scroll-header {
     background-color: rgba(255,255,255,0.95) !important;
     backdrop-filter: blur(20px);
