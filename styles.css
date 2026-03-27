@@ -975,7 +975,9 @@ button, input, select, textarea {
 .footer__logo-img {
     height: 150px; /* Logo del pie de página ampliado */
     object-fit: contain;
-    filter: brightness(0) invert(1);
+    background-color: #fff; /* Fondo blanco forzado por si el logo no tiene fondo transparente */
+    padding: 1rem; /* Margen interno para que el escudo no toque los bordes oscuros */
+    border-radius: 1rem; /* Bordes redondeados para estética */
 }
 
 .footer__description {
